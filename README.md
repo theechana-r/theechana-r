@@ -202,10 +202,6 @@ A marketplace platform designed to showcase traditional **handloom and handicraf
 
 # 📊 GitHub Analytics
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=theechana-r&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&title_color=42A5F5&icon_color=64B5F6" height="180"/>
-
 <br><br>
 
 <img src="https://streak-stats.demolab.com/?user=theechana-r&hide_border=true" width="70%"/>
