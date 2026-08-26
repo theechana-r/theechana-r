@@ -1,3 +1,4 @@
+<div style="background-color: black; color: white;">
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:64B5F6&height=220&section=header&text=Welcome%20to%20my%20Space&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Theechana%20R%20%7C%20Computer%20Science%20Student&descAlignY=58&descSize=18" width="100%"/>
@@ -152,9 +153,11 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 ## 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=theechana-r&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theechana-r&layout=compact&hide_border=true&cache_seconds=1800" height="180"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theechana-r&layout=compact&hide_border=true" height="180"/>
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=theechana-r&hide_border=true" width="70%"/>
 
 <br><br>
 
@@ -204,4 +207,5 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:64B5F6,50:1976D2,100:0D47A1&height=120&section=footer"/>
 
+</div>
 </div>
