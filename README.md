@@ -1,17 +1,56 @@
-<div style="background-color: black; color: white;">
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,50:1976D2,100:64B5F6&height=220&section=header&text=Welcome%20to%20my%20Space&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Theechana%20R%20%7C%20Computer%20Science%20Student&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,35:0D47A1,70:1976D2,100:64B5F6&height=250&section=header&text=Welcome%20to%20my%20Space&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Theechana%20R%20%7C%20Computer%20Science%20Student&descAlignY=58&descSize=18" width="100%"/>
 
 <br>
 
-<a href="https://github.com/theechana-r">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=42A5F5&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Theechana+R;Computer+Science+Student+%F0%9F%92%BB;Web+Developer+%F0%9F%8C%90;UI%2FUX+Enthusiast+%F0%9F%8E%A8;Building+Ideas+into+Reality+%E2%9C%A8" alt="Typing SVG"/>
-</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=theechana-r&label=PROFILE%20VIEWS&color=1976D2&style=for-the-badge" />
+
+</div>
+
+---
+
+<div align="center">
+
+# 👩🏻‍💻 About Me
+
+</div>
+
+<table align="center">
+<tr>
+<td width="100%" align="center">
+
+🎓 **B.Sc. Computer Science Student**
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=theechana-r&label=Profile%20Views&color=1976D2&style=flat-square" />
+💻 Interested in **Web Development & Software Development**
+
+<br>
+
+🎨 Love creating **clean and creative UI designs**
+
+<br>
+
+🚀 Building **real-world projects**
+
+<br>
+
+🌱 Always **learning something new**
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=64B5F6&center=true&vCenter=true&width=600&lines=Turning+ideas+into+interactive+experiences+%E2%9C%A8;Learning+%E2%80%A2+Building+%E2%80%A2+Creating+%F0%9F%92%99" />
 
 </div>
 
@@ -19,35 +58,16 @@
 
 <div align="center">
 
-## 👩🏻‍💻 About Me
-
-</div>
-
-```text
-🎓 B.Sc. Computer Science Student
-💻 Interested in Web Development & Software Development
-🎨 Love creating clean and creative UI designs
-🚀 Building real-world projects
-🌱 Always learning something new
-```
-
-<div align="center">
-
-### ✨ "Turning ideas into interactive experiences."
-
-</div>
-
----
-
-<div align="center">
-
-## ⚡ What I Do
+# ⚡ What I Do
 
 <table>
 <tr>
+
 <td align="center" width="33%">
 
-### 🌐 Web Development
+## 🌐
+
+### Web Development
 
 Building responsive and interactive websites using modern web technologies.
 
@@ -55,7 +75,9 @@ Building responsive and interactive websites using modern web technologies.
 
 <td align="center" width="33%">
 
-### 🎨 UI / UX
+## 🎨
+
+### UI / UX
 
 Creating clean, simple and user-friendly interfaces.
 
@@ -63,11 +85,14 @@ Creating clean, simple and user-friendly interfaces.
 
 <td align="center" width="33%">
 
-### 🚀 Projects
+## 🚀
+
+### Projects
 
 Turning ideas into functional real-world applications.
 
 </td>
+
 </tr>
 </table>
 
@@ -77,19 +102,25 @@ Turning ideas into functional real-world applications.
 
 <div align="center">
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 ### 🌐 Frontend
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js" />
 
+<br><br>
+
 ### ⚙️ Backend & Database
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
 
+<br><br>
+
 ### 💻 Programming
 
 <img src="https://skillicons.dev/icons?i=java,python" />
+
+<br><br>
 
 ### 🎨 Tools
 
@@ -101,20 +132,24 @@ Turning ideas into functional real-world applications.
 
 <div align="center">
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
 </div>
 
-<table>
+<table align="center">
 <tr>
 
 <td width="50%" valign="top">
 
-### ✈️ Travling!
+<div align="center">
 
-**Travel Booking Website**
+## ✈️ Travling!
 
-A responsive travel booking website developed using HTML, CSS, Bootstrap, JavaScript, Node.js and Express.js.
+### Travel Booking Website
+
+</div>
+
+A responsive travel booking website developed using **HTML, CSS, Bootstrap, JavaScript, Node.js and Express.js**.
 
 **Tech Used**
 
@@ -122,17 +157,27 @@ A responsive travel booking website developed using HTML, CSS, Bootstrap, JavaSc
 
 <br>
 
+<div align="center">
+
 <a href="https://github.com/theechana-r/travling">
-<img src="https://img.shields.io/badge/View%20Project-1976D2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-1976D2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</div>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🧵 Handloom & Handicraft Marketplace
+<div align="center">
 
-A marketplace platform designed to showcase traditional handloom and handicraft products.
+## 🧵 Handloom & Handicraft
+
+### Marketplace
+
+</div>
+
+A marketplace platform designed to showcase traditional **handloom and handicraft products**.
 
 **Tech Used**
 
@@ -140,7 +185,11 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 <br>
 
-<img src="https://img.shields.io/badge/Full--Stack%20Project-1976D2?style=for-the-badge&logo=code&logoColor=white"/>
+<div align="center">
+
+<img src="https://img.shields.io/badge/FULL--STACK%20PROJECT-1976D2?style=for-the-badge&logo=code&logoColor=white"/>
+
+</div>
 
 </td>
 
@@ -151,17 +200,27 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 <div align="center">
 
-## 📊 GitHub Analytics
+# 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theechana-r&layout=compact&hide_border=true&cache_seconds=1800" height="180"/>
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=theechana-r&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&title_color=42A5F5&icon_color=64B5F6" height="180"/>
 
 <br><br>
 
 <img src="https://streak-stats.demolab.com/?user=theechana-r&hide_border=true" width="70%"/>
 
-<br><br>
+</div>
 
-<img src="https://streak-stats.demolab.com?user=theechana-r&hide_border=true" width="70%"/>
+---
+
+<div align="center">
+
+# 🌱 Currently Learning
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=42A5F5&center=true&vCenter=true&width=650&lines=Full-Stack+Development;Modern+Web+Technologies;UI%2FUX+Design;Building+Better+Projects;Learning+%26+Growing+Every+Day+%F0%9F%8C%B1" />
 
 </div>
 
@@ -169,19 +228,11 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 <div align="center">
 
-## 🌱 Currently Learning
+# 🎯 My Goal
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=42A5F5&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Modern+Web+Technologies;UI%2FUX+Design;Building+Better+Projects;Learning+%26+Growing+Every+Day+%F0%9F%8C%B1" />
+<br>
 
-</div>
-
----
-
-<div align="center">
-
-## 🎯 My Goal
-
-**Learn → Build → Improve → Repeat**
+### Learn → Build → Improve → Repeat
 
 <br>
 
@@ -193,7 +244,9 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 <div align="center">
 
-## 🌐 Let's Connect
+# 🌐 Let's Connect
+
+<br>
 
 <a href="https://github.com/theechana-r">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -205,7 +258,6 @@ A marketplace platform designed to showcase traditional handloom and handicraft 
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:64B5F6,50:1976D2,100:0D47A1&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:64B5F6,50:1976D2,100:0D47A1&height=140&section=footer" width="100%"/>
 
-</div>
 </div>
